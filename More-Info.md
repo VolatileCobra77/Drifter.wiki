@@ -4,7 +4,7 @@ Drifter is built with an open source game engine called JMonekyEngine. I decided
 ***
 
 ## Executables
-To package the executables I wrote a custom Powershell script that uses packr (a Java utility that packs executables) to create the binaries for both platforms, although I didn't realise that I had to use a seperate JDK path for each OS. That is why the Linux executables are broken up to and including Beta 0.2.1.
+To package the executables I wrote a custom Powershell script that uses packr (a Java utility that packs executables) to create the binaries for both platforms, although I didn't realise that I had to use a seperate JDK path for each OS. That is why the Linux executables are broken up to but not including Beta 0.2.1.
 
 ***
 
