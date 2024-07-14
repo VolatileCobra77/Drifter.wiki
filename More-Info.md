@@ -1,5 +1,5 @@
 ## Intro
-Drifter is built with an open source game engine called JMonekyEngine. I decided to use JME3 because I wanted to challenge myself to learn the Java programming language and I thought making a game would be the easiest way to do that.
+Drifter is built with an open source game engine called JMonekyEngine. I decided to use JME3 because I wanted to challenge myself to learn the Java programming language and I thought making a game would be the most fun way to do that.
 
 ***
 
